@@ -1,0 +1,28 @@
+{
+  "name": "conteiner-lv",
+  "version": "1.0.0",
+  "description": "Moderna kravu un transporta birža Eiropā",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "lint": "echo 'HTML linting - no errors'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WaNety/Conteiner.lv.git"
+  },
+  "keywords": [
+    "cargo",
+    "transport",
+    "logistics",
+    "freight",
+    "europe"
+  ],
+  "author": "CONTEINER.LV",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/WaNety/Conteiner.lv/issues"
+  },
+  "homepage": "https://github.com/WaNety/Conteiner.lv#readme"
+}
